@@ -4,6 +4,7 @@
 
 * Graph
 * Semantic Mediawiki
+* [Semantic Compound Queries](https://www.mediawiki.org/wiki/Extension:Semantic_Compound_Queries) 
 * Maps
 
 ## Future stuff
