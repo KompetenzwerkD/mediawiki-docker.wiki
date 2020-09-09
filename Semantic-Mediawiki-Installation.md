@@ -5,6 +5,7 @@ https://www.semantic-mediawiki.org/wiki/Help:Installation
 When installing it in the mediawiki docker, there are some annoyances:
 * you have to install composer first
 * you need to install the php extensions for composer to work
+* you have to check SMW compabilities: https://www.semantic-mediawiki.org/wiki/Help:Compatibility
 
 ---
 
