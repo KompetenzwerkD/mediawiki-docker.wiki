@@ -1,3 +1,13 @@
+The easiest way to install SMW is to use composer following the instructions on the website:
+
+https://www.semantic-mediawiki.org/wiki/Help:Installation
+
+When installing it in the mediawiki docker, there are some annoyances:
+* you have to install composer first
+* you need to install the php extensions for composer to work
+
+---
+
 Install php extensions
 
 `docker-php-ext-install gd`
