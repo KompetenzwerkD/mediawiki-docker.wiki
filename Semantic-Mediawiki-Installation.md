@@ -25,3 +25,9 @@ Install composer
 Install SMW
 
 `php composer.phar require mediawiki/semantic-media-wiki "~3.2" --update-no-dev`
+
+---
+
+### Problems
+
+* SemanticCite Extension causes internal api error in the Special:Browse page
