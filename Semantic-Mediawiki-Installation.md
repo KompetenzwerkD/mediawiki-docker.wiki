@@ -31,3 +31,21 @@ Install SMW
 ### Problems
 
 * SemanticCite Extension causes internal api error in the Special:Browse page
+
+#### Page Forms
+
+* PageForm (4.9.5) has some problems with SMW (v. 3.2)
+* In order to be able to use the Special:CreateClass and Special:CreateProperty pages we have to fix two lines in the corresponding php files (`PageForms/specials/PF_CreateClass.php`  and `PageForms/specials/PF_Create_Property.php`)
+
+```
+$possibleTypes = $smwgContLang->getDatatypeLabels();
+```
+
+-> 
+
+```
+$possibleTypes = smwfContLang()->getDatatypeLabels(); 
+```
+
+https://www.mediawiki.org/wiki/Extension_talk:Page_Forms#Internal_Error_for_Special:CreateClass
+
