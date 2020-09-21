@@ -49,3 +49,4 @@ $possibleTypes = smwfContLang()->getDatatypeLabels();
 
 https://www.mediawiki.org/wiki/Extension_talk:Page_Forms#Internal_Error_for_Special:CreateClass
 
+The `$smwgContLang` global variable has to be replaced with the `smwfContLang()` function call on several occasions.
