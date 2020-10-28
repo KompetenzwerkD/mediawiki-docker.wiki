@@ -11,7 +11,7 @@ When installing it in the mediawiki docker, there are some annoyances:
 
 Install dependencies and tools 
 
-`apt-get install unzip`
+`apt-get install unzip`\
 `apt-get install libpng-dev wget vim`
 
 Install php extensions
